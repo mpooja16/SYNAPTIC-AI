@@ -1,0 +1,10 @@
+.git
+.venv
+**/node_modules
+**/__pycache__
+**/*.pyc
+**/*.sqlite3*
+frontend/dist
+*.zip
+*.log
+.pytest_cache

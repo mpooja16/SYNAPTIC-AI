@@ -1,0 +1,81 @@
+{
+  "source": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/MatchIt/lalonde.csv",
+  "sha256": "a49703ca0233ba0a27fa9cda959a38a07f6825def0f7743cf2380ce4e57dd3ef",
+  "outcome": "1978 earnings greater than zero",
+  "covariates": [
+    "married",
+    "nodegree"
+  ],
+  "unadjusted_difference": -0.014805014805014727,
+  "adjusted": {
+    "count": 614,
+    "strata": 4,
+    "minimum_arm_count": 9,
+    "standardized_risk_difference": 0.008745732114124272,
+    "conditional_bootstrap_95": [
+      -0.07364288860109276,
+      0.07858251682081202
+    ],
+    "assumptions": [
+      "Consistency",
+      "No unmeasured confounding given selected covariates",
+      "Positivity",
+      "Independent observations"
+    ],
+    "interval_scope": "Resamples within strata and arms; treats observed stratum weights as fixed."
+  },
+  "balance_diagnostics": {
+    "variables": {
+      "married": {
+        "unadjusted_standardized_difference": -0.7207553996032161,
+        "weighted_standardized_difference": 0.0
+      },
+      "nodegree": {
+        "unadjusted_standardized_difference": 0.23549062372309076,
+        "weighted_standardized_difference": 0.0
+      },
+      "age": {
+        "unadjusted_standardized_difference": -0.24230015619360892,
+        "weighted_standardized_difference": -0.033730042512182146
+      },
+      "educ": {
+        "unadjusted_standardized_difference": 0.04483024272766788,
+        "weighted_standardized_difference": 0.17989945309418612
+      },
+      "re74": {
+        "unadjusted_standardized_difference": -0.5967610540262941,
+        "weighted_standardized_difference": -0.3331729053245342
+      },
+      "re75": {
+        "unadjusted_standardized_difference": -0.2875538587218801,
+        "weighted_standardized_difference": -0.036990121820736355
+      }
+    },
+    "standardizer": "Pooled unweighted within-arm standard deviation",
+    "weighting": "Discrete stratum standardization using married and nodegree"
+  },
+  "adjustment_set_sensitivity": {
+    "married": {
+      "difference": 0.012514314361562695,
+      "interval": [
+        -0.06464084404080969,
+        0.0883394746861231
+      ]
+    },
+    "nodegree": {
+      "difference": -0.009965948136878199,
+      "interval": [
+        -0.08677906978642347,
+        0.05989721095402294
+      ]
+    },
+    "married+nodegree": {
+      "difference": 0.008745732114124272,
+      "interval": [
+        -0.07364288860109276,
+        0.07858251682081202
+      ]
+    }
+  },
+  "scope": "Illustrative observational analysis. Covariate adjustment is incomplete; selection bias and unmeasured confounding may remain. No causal effect is established."
+}

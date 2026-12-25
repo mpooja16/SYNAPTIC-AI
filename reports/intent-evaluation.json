@@ -1,0 +1,2132 @@
+{
+  "dataset": "intent_seed.json",
+  "training_count": 66,
+  "labels": [
+    "archive",
+    "allocate",
+    "summarize"
+  ],
+  "splits": {
+    "validation": {
+      "character_and_word": {
+        "overall": {
+          "count": 18,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "per_class": {
+            "archive": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "allocate": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "summarize": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion_matrix_actual_by_predicted": {
+            "archive": {
+              "archive": 6,
+              "allocate": 0,
+              "summarize": 0
+            },
+            "allocate": {
+              "archive": 0,
+              "allocate": 6,
+              "summarize": 0
+            },
+            "summarize": {
+              "archive": 0,
+              "allocate": 0,
+              "summarize": 6
+            }
+          },
+          "failures": []
+        },
+        "by_language": {
+          "en": {
+            "count": 3,
+            "accuracy": 1.0,
+            "macro_f1": 1.0,
+            "per_class": {
+              "archive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "allocate": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "summarize": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 1,
+                "allocate": 0,
+                "summarize": 0
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 1,
+                "summarize": 0
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": []
+          },
+          "es": {
+            "count": 3,
+            "accuracy": 1.0,
+            "macro_f1": 1.0,
+            "per_class": {
+              "archive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "allocate": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "summarize": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 1,
+                "allocate": 0,
+                "summarize": 0
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 1,
+                "summarize": 0
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": []
+          },
+          "fr": {
+            "count": 3,
+            "accuracy": 1.0,
+            "macro_f1": 1.0,
+            "per_class": {
+              "archive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "allocate": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "summarize": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 1,
+                "allocate": 0,
+                "summarize": 0
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 1,
+                "summarize": 0
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": []
+          },
+          "hi": {
+            "count": 3,
+            "accuracy": 1.0,
+            "macro_f1": 1.0,
+            "per_class": {
+              "archive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "allocate": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "summarize": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 1,
+                "allocate": 0,
+                "summarize": 0
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 1,
+                "summarize": 0
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": []
+          },
+          "ta": {
+            "count": 3,
+            "accuracy": 1.0,
+            "macro_f1": 1.0,
+            "per_class": {
+              "archive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "allocate": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "summarize": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 1,
+                "allocate": 0,
+                "summarize": 0
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 1,
+                "summarize": 0
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": []
+          },
+          "ta-en": {
+            "count": 3,
+            "accuracy": 1.0,
+            "macro_f1": 1.0,
+            "per_class": {
+              "archive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "allocate": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "summarize": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 1,
+                "allocate": 0,
+                "summarize": 0
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 1,
+                "summarize": 0
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": []
+          }
+        }
+      },
+      "word_only": {
+        "overall": {
+          "count": 18,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "per_class": {
+            "archive": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "allocate": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "summarize": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion_matrix_actual_by_predicted": {
+            "archive": {
+              "archive": 6,
+              "allocate": 0,
+              "summarize": 0
+            },
+            "allocate": {
+              "archive": 0,
+              "allocate": 6,
+              "summarize": 0
+            },
+            "summarize": {
+              "archive": 0,
+              "allocate": 0,
+              "summarize": 6
+            }
+          },
+          "failures": []
+        },
+        "by_language": {
+          "en": {
+            "count": 3,
+            "accuracy": 1.0,
+            "macro_f1": 1.0,
+            "per_class": {
+              "archive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "allocate": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "summarize": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 1,
+                "allocate": 0,
+                "summarize": 0
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 1,
+                "summarize": 0
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": []
+          },
+          "es": {
+            "count": 3,
+            "accuracy": 1.0,
+            "macro_f1": 1.0,
+            "per_class": {
+              "archive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "allocate": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "summarize": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 1,
+                "allocate": 0,
+                "summarize": 0
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 1,
+                "summarize": 0
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": []
+          },
+          "fr": {
+            "count": 3,
+            "accuracy": 1.0,
+            "macro_f1": 1.0,
+            "per_class": {
+              "archive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "allocate": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "summarize": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 1,
+                "allocate": 0,
+                "summarize": 0
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 1,
+                "summarize": 0
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": []
+          },
+          "hi": {
+            "count": 3,
+            "accuracy": 1.0,
+            "macro_f1": 1.0,
+            "per_class": {
+              "archive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "allocate": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "summarize": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 1,
+                "allocate": 0,
+                "summarize": 0
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 1,
+                "summarize": 0
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": []
+          },
+          "ta": {
+            "count": 3,
+            "accuracy": 1.0,
+            "macro_f1": 1.0,
+            "per_class": {
+              "archive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "allocate": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "summarize": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 1,
+                "allocate": 0,
+                "summarize": 0
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 1,
+                "summarize": 0
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": []
+          },
+          "ta-en": {
+            "count": 3,
+            "accuracy": 1.0,
+            "macro_f1": 1.0,
+            "per_class": {
+              "archive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "allocate": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "summarize": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 1,
+                "allocate": 0,
+                "summarize": 0
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 1,
+                "summarize": 0
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": []
+          }
+        }
+      },
+      "majority": {
+        "overall": {
+          "count": 18,
+          "accuracy": 0.3333333333333333,
+          "macro_f1": 0.16666666666666666,
+          "per_class": {
+            "archive": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0
+            },
+            "allocate": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0
+            },
+            "summarize": {
+              "precision": 0.3333333333333333,
+              "recall": 1.0,
+              "f1": 0.5
+            }
+          },
+          "confusion_matrix_actual_by_predicted": {
+            "archive": {
+              "archive": 0,
+              "allocate": 0,
+              "summarize": 6
+            },
+            "allocate": {
+              "archive": 0,
+              "allocate": 0,
+              "summarize": 6
+            },
+            "summarize": {
+              "archive": 0,
+              "allocate": 0,
+              "summarize": 6
+            }
+          },
+          "failures": [
+            {
+              "text": "Reserve compute capacity for the experiment",
+              "actual": "allocate",
+              "predicted": "summarize"
+            },
+            {
+              "text": "Store the previous draft in the archive",
+              "actual": "archive",
+              "predicted": "summarize"
+            },
+            {
+              "text": "Distribuye recursos de cómputo al proyecto",
+              "actual": "allocate",
+              "predicted": "summarize"
+            },
+            {
+              "text": "Archiva el documento terminado",
+              "actual": "archive",
+              "predicted": "summarize"
+            },
+            {
+              "text": "Alloue des ressources au projet",
+              "actual": "allocate",
+              "predicted": "summarize"
+            },
+            {
+              "text": "Archive la version précédente",
+              "actual": "archive",
+              "predicted": "summarize"
+            },
+            {
+              "text": "कार्य के लिए कंप्यूट संसाधन आरक्षित करें",
+              "actual": "allocate",
+              "predicted": "summarize"
+            },
+            {
+              "text": "पिछले मसौदे को अभिलेख में रखें",
+              "actual": "archive",
+              "predicted": "summarize"
+            },
+            {
+              "text": "சோதனைக்கு கணினி வளங்களை ஒதுக்கவும்",
+              "actual": "allocate",
+              "predicted": "summarize"
+            },
+            {
+              "text": "முந்தைய வரைவை காப்பகப்படுத்தவும்",
+              "actual": "archive",
+              "predicted": "summarize"
+            },
+            {
+              "text": "study ku processing resources assign pannunga",
+              "actual": "allocate",
+              "predicted": "summarize"
+            },
+            {
+              "text": "previous draft ah archive pannunga",
+              "actual": "archive",
+              "predicted": "summarize"
+            }
+          ]
+        },
+        "by_language": {
+          "en": {
+            "count": 3,
+            "accuracy": 0.3333333333333333,
+            "macro_f1": 0.16666666666666666,
+            "per_class": {
+              "archive": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0
+              },
+              "allocate": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0
+              },
+              "summarize": {
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "f1": 0.5
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": [
+              {
+                "text": "Reserve compute capacity for the experiment",
+                "actual": "allocate",
+                "predicted": "summarize"
+              },
+              {
+                "text": "Store the previous draft in the archive",
+                "actual": "archive",
+                "predicted": "summarize"
+              }
+            ]
+          },
+          "es": {
+            "count": 3,
+            "accuracy": 0.3333333333333333,
+            "macro_f1": 0.16666666666666666,
+            "per_class": {
+              "archive": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0
+              },
+              "allocate": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0
+              },
+              "summarize": {
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "f1": 0.5
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": [
+              {
+                "text": "Distribuye recursos de cómputo al proyecto",
+                "actual": "allocate",
+                "predicted": "summarize"
+              },
+              {
+                "text": "Archiva el documento terminado",
+                "actual": "archive",
+                "predicted": "summarize"
+              }
+            ]
+          },
+          "fr": {
+            "count": 3,
+            "accuracy": 0.3333333333333333,
+            "macro_f1": 0.16666666666666666,
+            "per_class": {
+              "archive": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0
+              },
+              "allocate": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0
+              },
+              "summarize": {
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "f1": 0.5
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": [
+              {
+                "text": "Alloue des ressources au projet",
+                "actual": "allocate",
+                "predicted": "summarize"
+              },
+              {
+                "text": "Archive la version précédente",
+                "actual": "archive",
+                "predicted": "summarize"
+              }
+            ]
+          },
+          "hi": {
+            "count": 3,
+            "accuracy": 0.3333333333333333,
+            "macro_f1": 0.16666666666666666,
+            "per_class": {
+              "archive": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0
+              },
+              "allocate": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0
+              },
+              "summarize": {
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "f1": 0.5
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": [
+              {
+                "text": "कार्य के लिए कंप्यूट संसाधन आरक्षित करें",
+                "actual": "allocate",
+                "predicted": "summarize"
+              },
+              {
+                "text": "पिछले मसौदे को अभिलेख में रखें",
+                "actual": "archive",
+                "predicted": "summarize"
+              }
+            ]
+          },
+          "ta": {
+            "count": 3,
+            "accuracy": 0.3333333333333333,
+            "macro_f1": 0.16666666666666666,
+            "per_class": {
+              "archive": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0
+              },
+              "allocate": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0
+              },
+              "summarize": {
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "f1": 0.5
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": [
+              {
+                "text": "சோதனைக்கு கணினி வளங்களை ஒதுக்கவும்",
+                "actual": "allocate",
+                "predicted": "summarize"
+              },
+              {
+                "text": "முந்தைய வரைவை காப்பகப்படுத்தவும்",
+                "actual": "archive",
+                "predicted": "summarize"
+              }
+            ]
+          },
+          "ta-en": {
+            "count": 3,
+            "accuracy": 0.3333333333333333,
+            "macro_f1": 0.16666666666666666,
+            "per_class": {
+              "archive": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0
+              },
+              "allocate": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0
+              },
+              "summarize": {
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "f1": 0.5
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": [
+              {
+                "text": "study ku processing resources assign pannunga",
+                "actual": "allocate",
+                "predicted": "summarize"
+              },
+              {
+                "text": "previous draft ah archive pannunga",
+                "actual": "archive",
+                "predicted": "summarize"
+              }
+            ]
+          }
+        }
+      },
+      "language_identification": {
+        "accuracy": 0.9444444444444444,
+        "errors": [
+          {
+            "text": "study ku processing resources assign pannunga",
+            "actual": "ta-en",
+            "predicted": "en"
+          }
+        ]
+      },
+      "calibration": {
+        "raw": {
+          "negative_log_likelihood": 0.0006897380104638417,
+          "multiclass_brier": 1.68335046675369e-05,
+          "ece_five_equal_width_bins": 0.0006854904118773516,
+          "bins": [
+            {
+              "count": 0,
+              "confidence_sum": 0.0,
+              "correct": 0
+            },
+            {
+              "count": 0,
+              "confidence_sum": 0.0,
+              "correct": 0
+            },
+            {
+              "count": 0,
+              "confidence_sum": 0.0,
+              "correct": 0
+            },
+            {
+              "count": 0,
+              "confidence_sum": 0.0,
+              "correct": 0
+            },
+            {
+              "count": 18,
+              "confidence_sum": 17.987661172586208,
+              "correct": 18
+            }
+          ]
+        },
+        "temperature_scaled": {
+          "negative_log_likelihood": 0.00016022058470336893,
+          "multiclass_brier": 9.210340006076905e-07,
+          "ece_five_equal_width_bins": 0.0001599898593879582,
+          "bins": [
+            {
+              "count": 0,
+              "confidence_sum": 0.0,
+              "correct": 0
+            },
+            {
+              "count": 0,
+              "confidence_sum": 0.0,
+              "correct": 0
+            },
+            {
+              "count": 0,
+              "confidence_sum": 0.0,
+              "correct": 0
+            },
+            {
+              "count": 0,
+              "confidence_sum": 0.0,
+              "correct": 0
+            },
+            {
+              "count": 18,
+              "confidence_sum": 17.997120182531017,
+              "correct": 18
+            }
+          ]
+        }
+      }
+    },
+    "test": {
+      "character_and_word": {
+        "overall": {
+          "count": 18,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "per_class": {
+            "archive": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "allocate": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "summarize": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion_matrix_actual_by_predicted": {
+            "archive": {
+              "archive": 6,
+              "allocate": 0,
+              "summarize": 0
+            },
+            "allocate": {
+              "archive": 0,
+              "allocate": 6,
+              "summarize": 0
+            },
+            "summarize": {
+              "archive": 0,
+              "allocate": 0,
+              "summarize": 6
+            }
+          },
+          "failures": []
+        },
+        "by_language": {
+          "en": {
+            "count": 3,
+            "accuracy": 1.0,
+            "macro_f1": 1.0,
+            "per_class": {
+              "archive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "allocate": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "summarize": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 1,
+                "allocate": 0,
+                "summarize": 0
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 1,
+                "summarize": 0
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": []
+          },
+          "es": {
+            "count": 3,
+            "accuracy": 1.0,
+            "macro_f1": 1.0,
+            "per_class": {
+              "archive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "allocate": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "summarize": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 1,
+                "allocate": 0,
+                "summarize": 0
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 1,
+                "summarize": 0
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": []
+          },
+          "fr": {
+            "count": 3,
+            "accuracy": 1.0,
+            "macro_f1": 1.0,
+            "per_class": {
+              "archive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "allocate": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "summarize": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 1,
+                "allocate": 0,
+                "summarize": 0
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 1,
+                "summarize": 0
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": []
+          },
+          "hi": {
+            "count": 3,
+            "accuracy": 1.0,
+            "macro_f1": 1.0,
+            "per_class": {
+              "archive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "allocate": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "summarize": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 1,
+                "allocate": 0,
+                "summarize": 0
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 1,
+                "summarize": 0
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": []
+          },
+          "ta": {
+            "count": 3,
+            "accuracy": 1.0,
+            "macro_f1": 1.0,
+            "per_class": {
+              "archive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "allocate": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "summarize": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 1,
+                "allocate": 0,
+                "summarize": 0
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 1,
+                "summarize": 0
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": []
+          },
+          "ta-en": {
+            "count": 3,
+            "accuracy": 1.0,
+            "macro_f1": 1.0,
+            "per_class": {
+              "archive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "allocate": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "summarize": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 1,
+                "allocate": 0,
+                "summarize": 0
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 1,
+                "summarize": 0
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": []
+          }
+        }
+      },
+      "word_only": {
+        "overall": {
+          "count": 18,
+          "accuracy": 0.9444444444444444,
+          "macro_f1": 0.9440559440559441,
+          "per_class": {
+            "archive": {
+              "precision": 0.8571428571428571,
+              "recall": 1.0,
+              "f1": 0.923076923076923
+            },
+            "allocate": {
+              "precision": 1.0,
+              "recall": 0.8333333333333334,
+              "f1": 0.9090909090909091
+            },
+            "summarize": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion_matrix_actual_by_predicted": {
+            "archive": {
+              "archive": 6,
+              "allocate": 0,
+              "summarize": 0
+            },
+            "allocate": {
+              "archive": 1,
+              "allocate": 5,
+              "summarize": 0
+            },
+            "summarize": {
+              "archive": 0,
+              "allocate": 0,
+              "summarize": 6
+            }
+          },
+          "failures": [
+            {
+              "text": "Répartis le calcul entre les tâches",
+              "actual": "allocate",
+              "predicted": "archive"
+            }
+          ]
+        },
+        "by_language": {
+          "en": {
+            "count": 3,
+            "accuracy": 1.0,
+            "macro_f1": 1.0,
+            "per_class": {
+              "archive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "allocate": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "summarize": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 1,
+                "allocate": 0,
+                "summarize": 0
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 1,
+                "summarize": 0
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": []
+          },
+          "es": {
+            "count": 3,
+            "accuracy": 1.0,
+            "macro_f1": 1.0,
+            "per_class": {
+              "archive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "allocate": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "summarize": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 1,
+                "allocate": 0,
+                "summarize": 0
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 1,
+                "summarize": 0
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": []
+          },
+          "fr": {
+            "count": 3,
+            "accuracy": 0.6666666666666666,
+            "macro_f1": 0.5555555555555555,
+            "per_class": {
+              "archive": {
+                "precision": 0.5,
+                "recall": 1.0,
+                "f1": 0.6666666666666666
+              },
+              "allocate": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0
+              },
+              "summarize": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 1,
+                "allocate": 0,
+                "summarize": 0
+              },
+              "allocate": {
+                "archive": 1,
+                "allocate": 0,
+                "summarize": 0
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": [
+              {
+                "text": "Répartis le calcul entre les tâches",
+                "actual": "allocate",
+                "predicted": "archive"
+              }
+            ]
+          },
+          "hi": {
+            "count": 3,
+            "accuracy": 1.0,
+            "macro_f1": 1.0,
+            "per_class": {
+              "archive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "allocate": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "summarize": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 1,
+                "allocate": 0,
+                "summarize": 0
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 1,
+                "summarize": 0
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": []
+          },
+          "ta": {
+            "count": 3,
+            "accuracy": 1.0,
+            "macro_f1": 1.0,
+            "per_class": {
+              "archive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "allocate": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "summarize": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 1,
+                "allocate": 0,
+                "summarize": 0
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 1,
+                "summarize": 0
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": []
+          },
+          "ta-en": {
+            "count": 3,
+            "accuracy": 1.0,
+            "macro_f1": 1.0,
+            "per_class": {
+              "archive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "allocate": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "summarize": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 1,
+                "allocate": 0,
+                "summarize": 0
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 1,
+                "summarize": 0
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": []
+          }
+        }
+      },
+      "majority": {
+        "overall": {
+          "count": 18,
+          "accuracy": 0.3333333333333333,
+          "macro_f1": 0.16666666666666666,
+          "per_class": {
+            "archive": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0
+            },
+            "allocate": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0
+            },
+            "summarize": {
+              "precision": 0.3333333333333333,
+              "recall": 1.0,
+              "f1": 0.5
+            }
+          },
+          "confusion_matrix_actual_by_predicted": {
+            "archive": {
+              "archive": 0,
+              "allocate": 0,
+              "summarize": 6
+            },
+            "allocate": {
+              "archive": 0,
+              "allocate": 0,
+              "summarize": 6
+            },
+            "summarize": {
+              "archive": 0,
+              "allocate": 0,
+              "summarize": 6
+            }
+          },
+          "failures": [
+            {
+              "text": "Distribute processing resources to the task",
+              "actual": "allocate",
+              "predicted": "summarize"
+            },
+            {
+              "text": "Archive the earlier document version",
+              "actual": "archive",
+              "predicted": "summarize"
+            },
+            {
+              "text": "Asigna presupuesto de cálculo al experimento",
+              "actual": "allocate",
+              "predicted": "summarize"
+            },
+            {
+              "text": "Guarda la versión antigua en el archivo",
+              "actual": "archive",
+              "predicted": "summarize"
+            },
+            {
+              "text": "Répartis le calcul entre les tâches",
+              "actual": "allocate",
+              "predicted": "summarize"
+            },
+            {
+              "text": "Conserve l’ancien brouillon aux archives",
+              "actual": "archive",
+              "predicted": "summarize"
+            },
+            {
+              "text": "प्रयोग के लिए गणना संसाधन बाँटें",
+              "actual": "allocate",
+              "predicted": "summarize"
+            },
+            {
+              "text": "पुरानी प्रति को संग्रहित करें",
+              "actual": "archive",
+              "predicted": "summarize"
+            },
+            {
+              "text": "திட்டத்திற்கு கணக்கீட்டு வளங்களை ஒதுக்குங்கள்",
+              "actual": "allocate",
+              "predicted": "summarize"
+            },
+            {
+              "text": "பழைய ஆவணத்தை காப்பகத்தில் சேமிக்கவும்",
+              "actual": "archive",
+              "predicted": "summarize"
+            },
+            {
+              "text": "experiment க்கு compute budget ஒதுக்குங்கள்",
+              "actual": "allocate",
+              "predicted": "summarize"
+            },
+            {
+              "text": "பழைய draft ஐ archive செய்யவும்",
+              "actual": "archive",
+              "predicted": "summarize"
+            }
+          ]
+        },
+        "by_language": {
+          "en": {
+            "count": 3,
+            "accuracy": 0.3333333333333333,
+            "macro_f1": 0.16666666666666666,
+            "per_class": {
+              "archive": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0
+              },
+              "allocate": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0
+              },
+              "summarize": {
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "f1": 0.5
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": [
+              {
+                "text": "Distribute processing resources to the task",
+                "actual": "allocate",
+                "predicted": "summarize"
+              },
+              {
+                "text": "Archive the earlier document version",
+                "actual": "archive",
+                "predicted": "summarize"
+              }
+            ]
+          },
+          "es": {
+            "count": 3,
+            "accuracy": 0.3333333333333333,
+            "macro_f1": 0.16666666666666666,
+            "per_class": {
+              "archive": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0
+              },
+              "allocate": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0
+              },
+              "summarize": {
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "f1": 0.5
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": [
+              {
+                "text": "Asigna presupuesto de cálculo al experimento",
+                "actual": "allocate",
+                "predicted": "summarize"
+              },
+              {
+                "text": "Guarda la versión antigua en el archivo",
+                "actual": "archive",
+                "predicted": "summarize"
+              }
+            ]
+          },
+          "fr": {
+            "count": 3,
+            "accuracy": 0.3333333333333333,
+            "macro_f1": 0.16666666666666666,
+            "per_class": {
+              "archive": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0
+              },
+              "allocate": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0
+              },
+              "summarize": {
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "f1": 0.5
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": [
+              {
+                "text": "Répartis le calcul entre les tâches",
+                "actual": "allocate",
+                "predicted": "summarize"
+              },
+              {
+                "text": "Conserve l’ancien brouillon aux archives",
+                "actual": "archive",
+                "predicted": "summarize"
+              }
+            ]
+          },
+          "hi": {
+            "count": 3,
+            "accuracy": 0.3333333333333333,
+            "macro_f1": 0.16666666666666666,
+            "per_class": {
+              "archive": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0
+              },
+              "allocate": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0
+              },
+              "summarize": {
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "f1": 0.5
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": [
+              {
+                "text": "प्रयोग के लिए गणना संसाधन बाँटें",
+                "actual": "allocate",
+                "predicted": "summarize"
+              },
+              {
+                "text": "पुरानी प्रति को संग्रहित करें",
+                "actual": "archive",
+                "predicted": "summarize"
+              }
+            ]
+          },
+          "ta": {
+            "count": 3,
+            "accuracy": 0.3333333333333333,
+            "macro_f1": 0.16666666666666666,
+            "per_class": {
+              "archive": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0
+              },
+              "allocate": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0
+              },
+              "summarize": {
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "f1": 0.5
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": [
+              {
+                "text": "திட்டத்திற்கு கணக்கீட்டு வளங்களை ஒதுக்குங்கள்",
+                "actual": "allocate",
+                "predicted": "summarize"
+              },
+              {
+                "text": "பழைய ஆவணத்தை காப்பகத்தில் சேமிக்கவும்",
+                "actual": "archive",
+                "predicted": "summarize"
+              }
+            ]
+          },
+          "ta-en": {
+            "count": 3,
+            "accuracy": 0.3333333333333333,
+            "macro_f1": 0.16666666666666666,
+            "per_class": {
+              "archive": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0
+              },
+              "allocate": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0
+              },
+              "summarize": {
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "f1": 0.5
+              }
+            },
+            "confusion_matrix_actual_by_predicted": {
+              "archive": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              },
+              "allocate": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              },
+              "summarize": {
+                "archive": 0,
+                "allocate": 0,
+                "summarize": 1
+              }
+            },
+            "failures": [
+              {
+                "text": "experiment க்கு compute budget ஒதுக்குங்கள்",
+                "actual": "allocate",
+                "predicted": "summarize"
+              },
+              {
+                "text": "பழைய draft ஐ archive செய்யவும்",
+                "actual": "archive",
+                "predicted": "summarize"
+              }
+            ]
+          }
+        }
+      },
+      "language_identification": {
+        "accuracy": 1.0,
+        "errors": []
+      },
+      "calibration": {
+        "raw": {
+          "negative_log_likelihood": 1.9909616357650772e-05,
+          "multiclass_brier": 1.1199806787629936e-08,
+          "ece_five_equal_width_bins": 1.9906684398860205e-05,
+          "bins": [
+            {
+              "count": 0,
+              "confidence_sum": 0.0,
+              "correct": 0
+            },
+            {
+              "count": 0,
+              "confidence_sum": 0.0,
+              "correct": 0
+            },
+            {
+              "count": 0,
+              "confidence_sum": 0.0,
+              "correct": 0
+            },
+            {
+              "count": 0,
+              "confidence_sum": 0.0,
+              "correct": 0
+            },
+            {
+              "count": 18,
+              "confidence_sum": 17.99964167968082,
+              "correct": 18
+            }
+          ]
+        },
+        "temperature_scaled": {
+          "negative_log_likelihood": 1.2318958244551465e-06,
+          "multiclass_brier": 4.9177461900188517e-11,
+          "ece_five_equal_width_bins": 1.2318833092371683e-06,
+          "bins": [
+            {
+              "count": 0,
+              "confidence_sum": 0.0,
+              "correct": 0
+            },
+            {
+              "count": 0,
+              "confidence_sum": 0.0,
+              "correct": 0
+            },
+            {
+              "count": 0,
+              "confidence_sum": 0.0,
+              "correct": 0
+            },
+            {
+              "count": 0,
+              "confidence_sum": 0.0,
+              "correct": 0
+            },
+            {
+              "count": 18,
+              "confidence_sum": 17.999977826100434,
+              "correct": 18
+            }
+          ]
+        }
+      }
+    }
+  },
+  "calibration_temperature": 0.75
+}

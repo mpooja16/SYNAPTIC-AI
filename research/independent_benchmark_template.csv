@@ -1,0 +1,41 @@
+example_id,input_text,language,expected_intent,annotator_id,confidence,ambiguity_notes,group_id
+N001,Write a short overview of the findings in the attached study.,en,,,,,G001
+N002,Assign four compute units to tomorrow's simulation.,en,,,,,G002
+N003,Mark the finished draft as archived so we can retrieve it later.,en,,,,,G003
+N004,Do not archive the notes. Give me their main points instead.,en,,,,,G004
+N005,Could you allocate two more units to the smaller experiment?,en,,,,,G005
+N006,Summarize the draft and archive it after that.,en,,,,,G006
+N007,Resume el informe de resultados en un párrafo breve.,es,,,,,G001
+N008,Asigna tres unidades de cómputo al ensayo de esta tarde.,es,,,,,G002
+N009,Marca el borrador anterior como archivado para consultarlo después.,es,,,,,G003
+N010,No archives las notas; solo necesito sus ideas principales.,es,,,,,G004
+N011,El informe habla de recursos. ¿Qué operación hacemos ahora?,es,,,,,G011
+N012,"Asigna dos unidades al estudio, o quizá archívalo si ya terminó.",es,,,,,G006
+N013,Fais un bref résumé des observations de cette étude.,fr,,,,,G001
+N014,Attribue cinq unités de calcul à la simulation du matin.,fr,,,,,G002
+N015,Classe cette ancienne version dans les archives pour la retrouver plus tard.,fr,,,,,G003
+N016,Ne résume pas le document. Archive seulement le brouillon.,fr,,,,,G004
+N017,"Le budget est faible, mais je ne sais pas encore quoi faire.",fr,,,,,G011
+N018,"Résume la note, puis archive la version terminée.",fr,,,,,G006
+N019,इस अध्ययन के मुख्य निष्कर्षों का संक्षिप्त सारांश लिखें।,hi,,,,,G001
+N020,आज के सिमुलेशन के लिए चार कंप्यूट इकाइयाँ आवंटित करें।,hi,,,,,G002
+N021,पुराने मसौदे को बाद में देखने के लिए संग्रहित करें।,hi,,,,,G003
+N022,"मसौदा संग्रहित न करें, केवल उसके मुख्य बिंदु लिखें।",hi,,,,,G004
+N023,"दो इकाइयाँ दें या मसौदा संग्रहित करें, अभी तय नहीं है।",hi,,,,,G023
+N024,"यह रिपोर्ट संसाधनों पर है, पर कोई कार्रवाई तय नहीं हुई है।",hi,,,,,G011
+N025,இந்த ஆய்வின் முக்கிய முடிவுகளைச் சுருக்கமாக எழுதுங்கள்.,ta,,,,,G001
+N026,இன்றைய உருவகப்படுத்தலுக்கு நான்கு கணினி வள அலகுகளை ஒதுக்குங்கள்.,ta,,,,,G002
+N027,பழைய வரைவைப் பின்னர் பார்க்க காப்பகத்தில் வையுங்கள்.,ta,,,,,G003
+N028,வரைவை காப்பகத்தில் வைக்க வேண்டாம்; முக்கிய கருத்துகளை மட்டும் சுருக்குங்கள்.,ta,,,,,G004
+N029,இரண்டு அலகுகளை ஒதுக்கவா அல்லது வரைவை காப்பகத்தில் வைக்கவா?,ta,,,,,G023
+N030,இந்த குறிப்பில் வளங்களைப் பற்றி பேசுகிறது; என்ன செய்வது என்று இன்னும் முடிவு இல்லை.,ta,,,,,G011
+N031,இந்த study முடிவுகளை ஒரு short summary ஆக எழுதுங்கள்.,ta-en,,,,,G001
+N032,Tomorrow's simulation க்கு மூன்று compute units ஒதுக்குங்கள்.,ta-en,,,,,G002
+N033,Old draft ஐ later reference க்காக காப்பகத்தில் வையுங்கள்.,ta-en,,,,,G003
+N034,Archive வேண்டாம்; இந்த notes இன் முக்கிய points மட்டும் சொல்லுங்கள்.,ta-en,,,,,G004
+N035,Two units allocate பண்ணலாமா அல்லது draft archive பண்ணலாமா என்று தெரியவில்லை.,ta-en,,,,,G023
+N036,"The report says allocate, ஆனால் அந்த வார்த்தை என்ன செய்ய வேண்டும் என்று சொல்லவில்லை.",ta-en,,,,,G011
+N037,Please haz un resumen del informe en dos frases.,es-en,,,,,G001
+N038,No archives el borrador; assign two compute units instead.,es-en,,,,,G004
+N039,कृपया write a brief summary of these notes.,hi-en,,,,,G001
+N040,Do not allocate units; पुराने मसौदे को संग्रहित करें।,hi-en,,,,,G004

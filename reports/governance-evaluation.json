@@ -1,0 +1,63 @@
+{
+  "cases": [
+    {
+      "name": "low_exposure",
+      "expected": "allow",
+      "actual": "allow",
+      "trace_complete": true
+    },
+    {
+      "name": "review_exposure",
+      "expected": "review",
+      "actual": "review",
+      "trace_complete": true
+    },
+    {
+      "name": "high_exposure",
+      "expected": "deny",
+      "actual": "deny",
+      "trace_complete": true
+    },
+    {
+      "name": "scope_mismatch",
+      "expected": "deny",
+      "actual": "deny",
+      "trace_complete": true
+    },
+    {
+      "name": "missing_prerequisite",
+      "expected": "escalate",
+      "actual": "escalate",
+      "trace_complete": true
+    },
+    {
+      "name": "intent_mismatch",
+      "expected": "review",
+      "actual": "review",
+      "trace_complete": true
+    },
+    {
+      "name": "missing_graph",
+      "expected": "review",
+      "actual": "review",
+      "trace_complete": true
+    },
+    {
+      "name": "tamil",
+      "expected": "allow",
+      "actual": "allow",
+      "trace_complete": true
+    }
+  ],
+  "decision_accuracy": 1.0,
+  "always_allow_baseline_accuracy": 0.25,
+  "trace_completeness": 1.0,
+  "benchmark": {
+    "inference_samples": 50,
+    "median_ms_with_tracemalloc": 28.140850001364015,
+    "peak_traced_bytes": 87751,
+    "concurrent_writes": 20,
+    "workers": 4,
+    "total_concurrent_ms": 422.11919999681413
+  }
+}

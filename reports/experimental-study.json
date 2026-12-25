@@ -1,0 +1,58 @@
+{
+  "experimental_source": "https://vincentarelbundock.github.io/Rdatasets/csv/causaldata/nsw_mixtape.csv",
+  "experimental_sha256": "72efd333a4b94a2bee55149d3542021d0adde03201d010ebe971e3e863360cd6",
+  "observational_source": "MatchIt LaLonde via Rdatasets",
+  "observational_sha256": "a49703ca0233ba0a27fa9cda959a38a07f6825def0f7743cf2380ce4e57dd3ef",
+  "outcome": "1978 earnings greater than zero",
+  "experimental": {
+    "count": 445,
+    "treated": 185,
+    "unadjusted_difference": 0.11060291060291061,
+    "standardized": {
+      "count": 445,
+      "strata": 4,
+      "minimum_arm_count": 9,
+      "standardized_risk_difference": 0.10286033126746948,
+      "conditional_bootstrap_95": [
+        0.016704893109387456,
+        0.1879123813690899
+      ],
+      "assumptions": [
+        "Consistency",
+        "No unmeasured confounding given selected covariates",
+        "Positivity",
+        "Independent observations"
+      ],
+      "interval_scope": "Resamples within strata and arms; treats observed stratum weights as fixed."
+    }
+  },
+  "experimental_randomization_test": {
+    "two_sided_p": 0.01739652069586083,
+    "repeats": 5000,
+    "seed": 42
+  },
+  "observational": {
+    "count": 614,
+    "treated": 185,
+    "unadjusted_difference": -0.014805014805014727,
+    "standardized": {
+      "count": 614,
+      "strata": 4,
+      "minimum_arm_count": 9,
+      "standardized_risk_difference": 0.008745732114124272,
+      "conditional_bootstrap_95": [
+        -0.07364288860109276,
+        0.07858251682081202
+      ],
+      "assumptions": [
+        "Consistency",
+        "No unmeasured confounding given selected covariates",
+        "Positivity",
+        "Independent observations"
+      ],
+      "interval_scope": "Resamples within strata and arms; treats observed stratum weights as fixed."
+    }
+  },
+  "observational_standardized_minus_experimental_raw": -0.10185717848878634,
+  "scope": "Experimental reference is an estimate with sampling uncertainty. The samples may share treated participants. The permutation test assumes complete random assignment under a sharp null. Differences do not establish estimator bias or validate observational identification."
+}

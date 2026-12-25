@@ -1,0 +1,54 @@
+name: Local prototype validation
+on:
+  workflow_dispatch:
+  push:
+  pull_request:
+
+jobs:
+  tests:
+    strategy:
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install Python dependencies
+        run: python -m pip install -r backend/requirements.txt
+      - name: Install frontend dependencies
+        run: npm ci --prefix frontend
+      - name: Backend tests
+        run: python -m pytest -q
+      - name: Frontend tests
+        run: npm run test --prefix frontend
+      - name: Lint and build
+        run: |
+          npm run lint --prefix frontend
+          npm run build --prefix frontend
+      - name: Install Playwright Chromium
+        if: runner.os == 'Linux'
+        working-directory: frontend
+        run: npx playwright install --with-deps chromium
+      - name: Browser and accessibility tests
+        if: runner.os == 'Linux'
+        env:
+          PLAYWRIGHT_CHANNEL: chromium
+        run: npm run test:e2e --prefix frontend
+      - name: Compiled application smoke
+        run: python scripts/production_smoke.py
+  containers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start Compose
+        run: docker compose up -d --build
+      - name: Check dashboard and worker
+        run: python scripts/container_smoke.py
+      - name: Stop Compose
+        if: always()
+        run: docker compose down

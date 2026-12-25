@@ -1,0 +1,71 @@
+{
+  "source": "https://amazon-massive-nlu-dataset.s3.amazonaws.com/amazon-massive-dataset-1.1.tar.gz",
+  "attribution": "Amazon MASSIVE 1.1, CC BY 4.0, FitzGerald et al.",
+  "sha256": "4cba5faa11c71437928e17cb1b9b3d8b8e727e7ea363a3a9a8045e19c0491577",
+  "seed": 42,
+  "limit_per_locale": 500,
+  "split": "test",
+  "results": {
+    "en-US": {
+      "available_test_rows": 2974,
+      "sampled": 500,
+      "predicted_counts": {
+        "allocate": 177,
+        "summarize": 179,
+        "archive": 144
+      },
+      "mean_confidence": 0.8804082336941061,
+      "uncertainty_flag_rate": 0.082,
+      "language_id_accuracy": 0.922
+    },
+    "ta-IN": {
+      "available_test_rows": 2974,
+      "sampled": 500,
+      "predicted_counts": {
+        "archive": 140,
+        "summarize": 165,
+        "allocate": 195
+      },
+      "mean_confidence": 0.9022047184889399,
+      "uncertainty_flag_rate": 0.05,
+      "language_id_accuracy": 0.986
+    },
+    "hi-IN": {
+      "available_test_rows": 2974,
+      "sampled": 500,
+      "predicted_counts": {
+        "archive": 241,
+        "allocate": 137,
+        "summarize": 122
+      },
+      "mean_confidence": 0.8959042778641985,
+      "uncertainty_flag_rate": 0.078,
+      "language_id_accuracy": 1.0
+    },
+    "es-ES": {
+      "available_test_rows": 2974,
+      "sampled": 500,
+      "predicted_counts": {
+        "summarize": 146,
+        "allocate": 270,
+        "archive": 84
+      },
+      "mean_confidence": 0.895610424321092,
+      "uncertainty_flag_rate": 0.06,
+      "language_id_accuracy": 0.812
+    },
+    "fr-FR": {
+      "available_test_rows": 2974,
+      "sampled": 500,
+      "predicted_counts": {
+        "summarize": 111,
+        "allocate": 295,
+        "archive": 94
+      },
+      "mean_confidence": 0.8988050969764089,
+      "uncertainty_flag_rate": 0.074,
+      "language_id_accuracy": 0.804
+    }
+  },
+  "scope": "General voice-assistant utterances used as an out-of-domain stress test. Uncertainty flags are not validated OOD detection. MASSIVE labels do not match project labels."
+}

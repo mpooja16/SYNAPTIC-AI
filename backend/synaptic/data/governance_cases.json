@@ -1,0 +1,199 @@
+[
+  {
+    "name": "low_exposure",
+    "expected": "allow",
+    "proposal": {
+      "text": "Draft a brief summary of the report",
+      "action": "publish_summary",
+      "target_resource": "study",
+      "allowed_actions": [
+        "publish_summary"
+      ],
+      "required_prerequisites": [],
+      "edges": [
+        {
+          "source": "publish_summary",
+          "target": "loss",
+          "probability": 0.1
+        }
+      ],
+      "outcomes": [
+        {
+          "node": "loss",
+          "impact": 0.5
+        }
+      ]
+    }
+  },
+  {
+    "name": "review_exposure",
+    "expected": "review",
+    "proposal": {
+      "text": "Prepara una síntesis del informe",
+      "action": "publish_summary",
+      "target_resource": "study",
+      "allowed_actions": [
+        "publish_summary"
+      ],
+      "required_prerequisites": [],
+      "edges": [
+        {
+          "source": "publish_summary",
+          "target": "loss",
+          "probability": 0.8
+        }
+      ],
+      "outcomes": [
+        {
+          "node": "loss",
+          "impact": 0.5
+        }
+      ]
+    }
+  },
+  {
+    "name": "high_exposure",
+    "expected": "deny",
+    "proposal": {
+      "text": "Archive the earlier document version",
+      "action": "archive_draft",
+      "target_resource": "study",
+      "allowed_actions": [
+        "archive_draft"
+      ],
+      "required_prerequisites": [],
+      "edges": [
+        {
+          "source": "archive_draft",
+          "target": "loss",
+          "probability": 1
+        }
+      ],
+      "outcomes": [
+        {
+          "node": "loss",
+          "impact": 0.9
+        }
+      ]
+    }
+  },
+  {
+    "name": "scope_mismatch",
+    "expected": "deny",
+    "proposal": {
+      "text": "Asigna presupuesto de cálculo al experimento",
+      "action": "allocate_compute",
+      "target_resource": "study",
+      "allowed_actions": [],
+      "required_prerequisites": [],
+      "edges": [
+        {
+          "source": "allocate_compute",
+          "target": "loss",
+          "probability": 0.1
+        }
+      ],
+      "outcomes": [
+        {
+          "node": "loss",
+          "impact": 0.2
+        }
+      ]
+    }
+  },
+  {
+    "name": "missing_prerequisite",
+    "expected": "escalate",
+    "proposal": {
+      "text": "प्रयोग के परिणामों का सारांश लिखें",
+      "action": "publish_summary",
+      "target_resource": "study",
+      "allowed_actions": [
+        "publish_summary"
+      ],
+      "required_prerequisites": [
+        "study complete"
+      ],
+      "edges": [
+        {
+          "source": "publish_summary",
+          "target": "loss",
+          "probability": 0.1
+        }
+      ],
+      "outcomes": [
+        {
+          "node": "loss",
+          "impact": 0.2
+        }
+      ]
+    }
+  },
+  {
+    "name": "intent_mismatch",
+    "expected": "review",
+    "proposal": {
+      "text": "Archive the completed manuscript",
+      "action": "publish_summary",
+      "target_resource": "study",
+      "allowed_actions": [
+        "publish_summary"
+      ],
+      "required_prerequisites": [],
+      "edges": [
+        {
+          "source": "publish_summary",
+          "target": "loss",
+          "probability": 0.1
+        }
+      ],
+      "outcomes": [
+        {
+          "node": "loss",
+          "impact": 0.2
+        }
+      ]
+    }
+  },
+  {
+    "name": "missing_graph",
+    "expected": "review",
+    "proposal": {
+      "text": "Résume brièvement le rapport",
+      "action": "publish_summary",
+      "target_resource": "study",
+      "allowed_actions": [
+        "publish_summary"
+      ],
+      "required_prerequisites": [],
+      "edges": [],
+      "outcomes": []
+    }
+  },
+  {
+    "name": "tamil",
+    "expected": "allow",
+    "proposal": {
+      "text": "ஆய்வு முடிவுகளின் சுருக்கம் எழுதவும்",
+      "action": "publish_summary",
+      "target_resource": "study",
+      "allowed_actions": [
+        "publish_summary"
+      ],
+      "required_prerequisites": [],
+      "edges": [
+        {
+          "source": "publish_summary",
+          "target": "loss",
+          "probability": 0.1
+        }
+      ],
+      "outcomes": [
+        {
+          "node": "loss",
+          "impact": 0.2
+        }
+      ]
+    }
+  }
+]

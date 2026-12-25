@@ -1,0 +1,157 @@
+{
+  "scope": "Three synthetic models, one seed; illustrative errors only.",
+  "metrics": {
+    "observational_association_mae": 0.3123296613627091,
+    "sample_observational_association_mae": 0.2998995747395374,
+    "randomized_estimate_mae": 0.010000000000000009
+  },
+  "results": [
+    {
+      "scenario": "confounded",
+      "description": "Workload affects both review and delays",
+      "samples_per_intervention_arm": 5000,
+      "seed": 42,
+      "nodes": [
+        {
+          "name": "workload",
+          "parents": [],
+          "probabilities": {
+            "": 0.4
+          }
+        },
+        {
+          "name": "review",
+          "parents": [
+            "workload"
+          ],
+          "probabilities": {
+            "0": 0.15,
+            "1": 0.85
+          }
+        },
+        {
+          "name": "delay",
+          "parents": [
+            "workload",
+            "review"
+          ],
+          "probabilities": {
+            "00": 0.1,
+            "01": 0.2,
+            "10": 0.65,
+            "11": 0.75
+          }
+        }
+      ],
+      "exact_interventional": [
+        0.32,
+        0.42000000000000004
+      ],
+      "exact_effect": 0.10000000000000003,
+      "observational_association": 0.47698898408812734,
+      "sample_observational_association": 0.4553676330133112,
+      "randomized_estimate": 0.08660000000000001,
+      "observational_group_counts": [
+        2868,
+        2132
+      ],
+      "scope": "Synthetic binary SCM; effects depend on the specified graph and probabilities."
+    },
+    {
+      "scenario": "mediated",
+      "description": "Review affects delay through an intermediate check",
+      "samples_per_intervention_arm": 5000,
+      "seed": 42,
+      "nodes": [
+        {
+          "name": "review",
+          "parents": [],
+          "probabilities": {
+            "": 0.5
+          }
+        },
+        {
+          "name": "check",
+          "parents": [
+            "review"
+          ],
+          "probabilities": {
+            "0": 0.2,
+            "1": 0.8
+          }
+        },
+        {
+          "name": "delay",
+          "parents": [
+            "check"
+          ],
+          "probabilities": {
+            "0": 0.15,
+            "1": 0.7
+          }
+        }
+      ],
+      "exact_interventional": [
+        0.26,
+        0.59
+      ],
+      "exact_effect": 0.32999999999999996,
+      "observational_association": 0.32999999999999996,
+      "sample_observational_association": 0.32854960213934253,
+      "randomized_estimate": 0.32299999999999995,
+      "observational_group_counts": [
+        2563,
+        2437
+      ],
+      "scope": "Synthetic binary SCM; effects depend on the specified graph and probabilities."
+    },
+    {
+      "scenario": "null",
+      "description": "Workload creates association with no review effect",
+      "samples_per_intervention_arm": 5000,
+      "seed": 42,
+      "nodes": [
+        {
+          "name": "workload",
+          "parents": [],
+          "probabilities": {
+            "": 0.5
+          }
+        },
+        {
+          "name": "review",
+          "parents": [
+            "workload"
+          ],
+          "probabilities": {
+            "0": 0.1,
+            "1": 0.9
+          }
+        },
+        {
+          "name": "delay",
+          "parents": [
+            "workload"
+          ],
+          "probabilities": {
+            "0": 0.1,
+            "1": 0.8
+          }
+        }
+      ],
+      "exact_interventional": [
+        0.45,
+        0.45
+      ],
+      "exact_effect": 0.0,
+      "observational_association": 0.56,
+      "sample_observational_association": 0.5428806933446436,
+      "randomized_estimate": -0.009599999999999997,
+      "observational_group_counts": [
+        2545,
+        2455
+      ],
+      "scope": "Synthetic binary SCM; effects depend on the specified graph and probabilities."
+    }
+  ]
+}

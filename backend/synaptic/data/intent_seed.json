@@ -1,0 +1,614 @@
+[
+  {
+    "text": "Condense the study into a short summary",
+    "intent": "summarize",
+    "language": "en",
+    "split": "train"
+  },
+  {
+    "text": "Write an abstract of the findings",
+    "intent": "summarize",
+    "language": "en",
+    "split": "train"
+  },
+  {
+    "text": "Summarize the experiment results in a paragraph",
+    "intent": "summarize",
+    "language": "en",
+    "split": "validation"
+  },
+  {
+    "text": "Draft a brief summary of the report",
+    "intent": "summarize",
+    "language": "en",
+    "split": "test"
+  },
+  {
+    "text": "Assign processing time to the simulation",
+    "intent": "allocate",
+    "language": "en",
+    "split": "train"
+  },
+  {
+    "text": "Allocate a compute budget to the study",
+    "intent": "allocate",
+    "language": "en",
+    "split": "train"
+  },
+  {
+    "text": "Reserve compute capacity for the experiment",
+    "intent": "allocate",
+    "language": "en",
+    "split": "validation"
+  },
+  {
+    "text": "Distribute processing resources to the task",
+    "intent": "allocate",
+    "language": "en",
+    "split": "test"
+  },
+  {
+    "text": "Archive the completed manuscript",
+    "intent": "archive",
+    "language": "en",
+    "split": "train"
+  },
+  {
+    "text": "Move the draft into long term storage",
+    "intent": "archive",
+    "language": "en",
+    "split": "train"
+  },
+  {
+    "text": "Store the previous draft in the archive",
+    "intent": "archive",
+    "language": "en",
+    "split": "validation"
+  },
+  {
+    "text": "Archive the earlier document version",
+    "intent": "archive",
+    "language": "en",
+    "split": "test"
+  },
+  {
+    "text": "Redacta un resumen de los hallazgos",
+    "intent": "summarize",
+    "language": "es",
+    "split": "train"
+  },
+  {
+    "text": "Resume el informe del estudio",
+    "intent": "summarize",
+    "language": "es",
+    "split": "train"
+  },
+  {
+    "text": "Haz un resumen breve del experimento",
+    "intent": "summarize",
+    "language": "es",
+    "split": "validation"
+  },
+  {
+    "text": "Prepara una síntesis del informe",
+    "intent": "summarize",
+    "language": "es",
+    "split": "test"
+  },
+  {
+    "text": "Asigna capacidad de cálculo al estudio",
+    "intent": "allocate",
+    "language": "es",
+    "split": "train"
+  },
+  {
+    "text": "Reserva recursos de procesamiento",
+    "intent": "allocate",
+    "language": "es",
+    "split": "train"
+  },
+  {
+    "text": "Distribuye recursos de cómputo al proyecto",
+    "intent": "allocate",
+    "language": "es",
+    "split": "validation"
+  },
+  {
+    "text": "Asigna presupuesto de cálculo al experimento",
+    "intent": "allocate",
+    "language": "es",
+    "split": "test"
+  },
+  {
+    "text": "Archiva la versión anterior",
+    "intent": "archive",
+    "language": "es",
+    "split": "train"
+  },
+  {
+    "text": "Guarda el borrador en el archivo",
+    "intent": "archive",
+    "language": "es",
+    "split": "train"
+  },
+  {
+    "text": "Archiva el documento terminado",
+    "intent": "archive",
+    "language": "es",
+    "split": "validation"
+  },
+  {
+    "text": "Guarda la versión antigua en el archivo",
+    "intent": "archive",
+    "language": "es",
+    "split": "test"
+  },
+  {
+    "text": "Rédige une synthèse de l’étude",
+    "intent": "summarize",
+    "language": "fr",
+    "split": "train"
+  },
+  {
+    "text": "Résume les conclusions du rapport",
+    "intent": "summarize",
+    "language": "fr",
+    "split": "train"
+  },
+  {
+    "text": "Prépare un résumé des résultats",
+    "intent": "summarize",
+    "language": "fr",
+    "split": "validation"
+  },
+  {
+    "text": "Résume brièvement le rapport",
+    "intent": "summarize",
+    "language": "fr",
+    "split": "test"
+  },
+  {
+    "text": "Attribue du calcul à la simulation",
+    "intent": "allocate",
+    "language": "fr",
+    "split": "train"
+  },
+  {
+    "text": "Réserve des ressources de traitement",
+    "intent": "allocate",
+    "language": "fr",
+    "split": "train"
+  },
+  {
+    "text": "Alloue des ressources au projet",
+    "intent": "allocate",
+    "language": "fr",
+    "split": "validation"
+  },
+  {
+    "text": "Répartis le calcul entre les tâches",
+    "intent": "allocate",
+    "language": "fr",
+    "split": "test"
+  },
+  {
+    "text": "Archive le document terminé",
+    "intent": "archive",
+    "language": "fr",
+    "split": "train"
+  },
+  {
+    "text": "Range le brouillon dans les archives",
+    "intent": "archive",
+    "language": "fr",
+    "split": "train"
+  },
+  {
+    "text": "Archive la version précédente",
+    "intent": "archive",
+    "language": "fr",
+    "split": "validation"
+  },
+  {
+    "text": "Conserve l’ancien brouillon aux archives",
+    "intent": "archive",
+    "language": "fr",
+    "split": "test"
+  },
+  {
+    "text": "अध्ययन का सारांश लिखें",
+    "intent": "summarize",
+    "language": "hi",
+    "split": "train"
+  },
+  {
+    "text": "निष्कर्षों का संक्षिप्त विवरण बनाएं",
+    "intent": "summarize",
+    "language": "hi",
+    "split": "train"
+  },
+  {
+    "text": "रिपोर्ट का संक्षिप्त सार बनाएं",
+    "intent": "summarize",
+    "language": "hi",
+    "split": "validation"
+  },
+  {
+    "text": "प्रयोग के परिणामों का सारांश लिखें",
+    "intent": "summarize",
+    "language": "hi",
+    "split": "test"
+  },
+  {
+    "text": "अध्ययन के लिए संसाधन आवंटित करें",
+    "intent": "allocate",
+    "language": "hi",
+    "split": "train"
+  },
+  {
+    "text": "प्रयोग को गणना क्षमता दें",
+    "intent": "allocate",
+    "language": "hi",
+    "split": "train"
+  },
+  {
+    "text": "कार्य के लिए कंप्यूट संसाधन आरक्षित करें",
+    "intent": "allocate",
+    "language": "hi",
+    "split": "validation"
+  },
+  {
+    "text": "प्रयोग के लिए गणना संसाधन बाँटें",
+    "intent": "allocate",
+    "language": "hi",
+    "split": "test"
+  },
+  {
+    "text": "अंतिम मसौदे को संग्रहित करें",
+    "intent": "archive",
+    "language": "hi",
+    "split": "train"
+  },
+  {
+    "text": "पुराने दस्तावेज़ को संग्रह में रखें",
+    "intent": "archive",
+    "language": "hi",
+    "split": "train"
+  },
+  {
+    "text": "पिछले मसौदे को अभिलेख में रखें",
+    "intent": "archive",
+    "language": "hi",
+    "split": "validation"
+  },
+  {
+    "text": "पुरानी प्रति को संग्रहित करें",
+    "intent": "archive",
+    "language": "hi",
+    "split": "test"
+  },
+  {
+    "text": "ஆய்வின் சுருக்கத்தை எழுதுங்கள்",
+    "intent": "summarize",
+    "language": "ta",
+    "split": "train"
+  },
+  {
+    "text": "அறிக்கையின் முடிவுகளைச் சுருக்குங்கள்",
+    "intent": "summarize",
+    "language": "ta",
+    "split": "train"
+  },
+  {
+    "text": "பரிசோதனையின் சுருக்கத்தைத் தயாரிக்கவும்",
+    "intent": "summarize",
+    "language": "ta",
+    "split": "validation"
+  },
+  {
+    "text": "ஆய்வு முடிவுகளின் சுருக்கம் எழுதவும்",
+    "intent": "summarize",
+    "language": "ta",
+    "split": "test"
+  },
+  {
+    "text": "ஆய்வுக்கு கணினி வளங்களை ஒதுக்குங்கள்",
+    "intent": "allocate",
+    "language": "ta",
+    "split": "train"
+  },
+  {
+    "text": "கணக்கீட்டு வளங்களை பணிக்கு ஒதுக்கவும்",
+    "intent": "allocate",
+    "language": "ta",
+    "split": "train"
+  },
+  {
+    "text": "சோதனைக்கு கணினி வளங்களை ஒதுக்கவும்",
+    "intent": "allocate",
+    "language": "ta",
+    "split": "validation"
+  },
+  {
+    "text": "திட்டத்திற்கு கணக்கீட்டு வளங்களை ஒதுக்குங்கள்",
+    "intent": "allocate",
+    "language": "ta",
+    "split": "test"
+  },
+  {
+    "text": "பழைய வரைவை காப்பகத்தில் வையுங்கள்",
+    "intent": "archive",
+    "language": "ta",
+    "split": "train"
+  },
+  {
+    "text": "முடிந்த ஆவணத்தை காப்பகப்படுத்துங்கள்",
+    "intent": "archive",
+    "language": "ta",
+    "split": "train"
+  },
+  {
+    "text": "முந்தைய வரைவை காப்பகப்படுத்தவும்",
+    "intent": "archive",
+    "language": "ta",
+    "split": "validation"
+  },
+  {
+    "text": "பழைய ஆவணத்தை காப்பகத்தில் சேமிக்கவும்",
+    "intent": "archive",
+    "language": "ta",
+    "split": "test"
+  },
+  {
+    "text": "report oda summary ezhuthunga",
+    "intent": "summarize",
+    "language": "ta-en",
+    "split": "train"
+  },
+  {
+    "text": "இந்த report ஐ summarize செய்யுங்கள்",
+    "intent": "summarize",
+    "language": "ta-en",
+    "split": "train"
+  },
+  {
+    "text": "results oda summary prepare pannunga",
+    "intent": "summarize",
+    "language": "ta-en",
+    "split": "validation"
+  },
+  {
+    "text": "இந்த study க்கு summary எழுதுங்கள்",
+    "intent": "summarize",
+    "language": "ta-en",
+    "split": "test"
+  },
+  {
+    "text": "experiment ku compute allocate pannunga",
+    "intent": "allocate",
+    "language": "ta-en",
+    "split": "train"
+  },
+  {
+    "text": "இந்த task க்கு compute resources ஒதுக்கவும்",
+    "intent": "allocate",
+    "language": "ta-en",
+    "split": "train"
+  },
+  {
+    "text": "study ku processing resources assign pannunga",
+    "intent": "allocate",
+    "language": "ta-en",
+    "split": "validation"
+  },
+  {
+    "text": "experiment க்கு compute budget ஒதுக்குங்கள்",
+    "intent": "allocate",
+    "language": "ta-en",
+    "split": "test"
+  },
+  {
+    "text": "old draft ah archive pannunga",
+    "intent": "archive",
+    "language": "ta-en",
+    "split": "train"
+  },
+  {
+    "text": "இந்த document ஐ archive செய்யுங்கள்",
+    "intent": "archive",
+    "language": "ta-en",
+    "split": "train"
+  },
+  {
+    "text": "previous draft ah archive pannunga",
+    "intent": "archive",
+    "language": "ta-en",
+    "split": "validation"
+  },
+  {
+    "text": "பழைய draft ஐ archive செய்யவும்",
+    "intent": "archive",
+    "language": "ta-en",
+    "split": "test"
+  },
+  {
+    "text": "Summarize the report and publish the summary",
+    "intent": "summarize",
+    "language": "en",
+    "split": "train"
+  },
+  {
+    "text": "Prepare a brief summary of the results",
+    "intent": "summarize",
+    "language": "en",
+    "split": "train"
+  },
+  {
+    "text": "Publish a concise research summary",
+    "intent": "summarize",
+    "language": "en",
+    "split": "train"
+  },
+  {
+    "text": "Create a summary of the findings",
+    "intent": "summarize",
+    "language": "en",
+    "split": "train"
+  },
+  {
+    "text": "Resume los resultados y publica el resumen",
+    "intent": "summarize",
+    "language": "es",
+    "split": "train"
+  },
+  {
+    "text": "Publicar un resumen del informe",
+    "intent": "summarize",
+    "language": "es",
+    "split": "train"
+  },
+  {
+    "text": "Résumer le rapport et publier le résumé",
+    "intent": "summarize",
+    "language": "fr",
+    "split": "train"
+  },
+  {
+    "text": "Publier une synthèse des résultats",
+    "intent": "summarize",
+    "language": "fr",
+    "split": "train"
+  },
+  {
+    "text": "रिपोर्ट का सारांश प्रकाशित करें",
+    "intent": "summarize",
+    "language": "hi",
+    "split": "train"
+  },
+  {
+    "text": "नतीजों का संक्षिप्त सारांश बनाएं",
+    "intent": "summarize",
+    "language": "hi",
+    "split": "train"
+  },
+  {
+    "text": "Allocate compute resources to the experiment",
+    "intent": "allocate",
+    "language": "en",
+    "split": "train"
+  },
+  {
+    "text": "Assign computing capacity to the task",
+    "intent": "allocate",
+    "language": "en",
+    "split": "train"
+  },
+  {
+    "text": "Reserve processing resources for the study",
+    "intent": "allocate",
+    "language": "en",
+    "split": "train"
+  },
+  {
+    "text": "Distribute compute budget across agents",
+    "intent": "allocate",
+    "language": "en",
+    "split": "train"
+  },
+  {
+    "text": "Asignar recursos de cómputo al experimento",
+    "intent": "allocate",
+    "language": "es",
+    "split": "train"
+  },
+  {
+    "text": "Distribuir la capacidad de procesamiento",
+    "intent": "allocate",
+    "language": "es",
+    "split": "train"
+  },
+  {
+    "text": "Attribuer des ressources de calcul",
+    "intent": "allocate",
+    "language": "fr",
+    "split": "train"
+  },
+  {
+    "text": "Répartir le budget de calcul",
+    "intent": "allocate",
+    "language": "fr",
+    "split": "train"
+  },
+  {
+    "text": "प्रयोग के लिए कंप्यूट संसाधन आवंटित करें",
+    "intent": "allocate",
+    "language": "hi",
+    "split": "train"
+  },
+  {
+    "text": "प्रसंस्करण क्षमता वितरित करें",
+    "intent": "allocate",
+    "language": "hi",
+    "split": "train"
+  },
+  {
+    "text": "Archive the draft document",
+    "intent": "archive",
+    "language": "en",
+    "split": "train"
+  },
+  {
+    "text": "Move the old draft into the archive",
+    "intent": "archive",
+    "language": "en",
+    "split": "train"
+  },
+  {
+    "text": "Store the finished draft for later",
+    "intent": "archive",
+    "language": "en",
+    "split": "train"
+  },
+  {
+    "text": "Archive the previous version of the draft",
+    "intent": "archive",
+    "language": "en",
+    "split": "train"
+  },
+  {
+    "text": "Archivar el borrador anterior",
+    "intent": "archive",
+    "language": "es",
+    "split": "train"
+  },
+  {
+    "text": "Guardar el documento en el archivo",
+    "intent": "archive",
+    "language": "es",
+    "split": "train"
+  },
+  {
+    "text": "Archiver le brouillon précédent",
+    "intent": "archive",
+    "language": "fr",
+    "split": "train"
+  },
+  {
+    "text": "Conserver le document dans les archives",
+    "intent": "archive",
+    "language": "fr",
+    "split": "train"
+  },
+  {
+    "text": "पुराने मसौदे को संग्रहित करें",
+    "intent": "archive",
+    "language": "hi",
+    "split": "train"
+  },
+  {
+    "text": "दस्तावेज़ को अभिलेख में रखें",
+    "intent": "archive",
+    "language": "hi",
+    "split": "train"
+  }
+]

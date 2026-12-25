@@ -1,0 +1,19 @@
+{
+  "scope": "Synthetic confounded SCM; conditional bootstrap with 100 resamples per trial.",
+  "trials": 30,
+  "samples": 500,
+  "seed": 42,
+  "true_effect": 0.10000000000000003,
+  "overlap_failures": 0,
+  "unadjusted": {
+    "count": 30,
+    "bias": 0.3700021082453634,
+    "rmse": 0.37287302813015555
+  },
+  "adjusted": {
+    "count": 30,
+    "bias": -0.0062357194635829245,
+    "rmse": 0.06125594574460015
+  },
+  "conditional_interval_coverage": 0.8666666666666667
+}

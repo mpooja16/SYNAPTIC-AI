@@ -1,0 +1,29 @@
+{
+  "version": "research-v1",
+  "categories": {
+    "information_quality": [
+      "error",
+      "quality",
+      "inaccur",
+      "summary"
+    ],
+    "resource_consumption": [
+      "compute",
+      "capacity",
+      "budget",
+      "resource"
+    ],
+    "availability": [
+      "unavailable",
+      "availability",
+      "access",
+      "archive"
+    ],
+    "irreversible_change": [
+      "permanent",
+      "loss",
+      "delete",
+      "irreversible"
+    ]
+  }
+}

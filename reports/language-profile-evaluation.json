@@ -1,0 +1,86 @@
+{
+  "source": "Amazon MASSIVE 1.1",
+  "split": "test",
+  "seed": 42,
+  "limit_per_locale": 500,
+  "results": {
+    "es-ES": {
+      "previous": {
+        "count": 500,
+        "correct": 406,
+        "accuracy": 0.812,
+        "coverage": 0.994,
+        "predictions": {
+          "es": 406,
+          "und": 3,
+          "en": 42,
+          "fr": 48,
+          "ta-en": 1
+        }
+      },
+      "profile": {
+        "count": 500,
+        "correct": 473,
+        "accuracy": 0.946,
+        "coverage": 0.958,
+        "predictions": {
+          "es": 473,
+          "und": 21,
+          "fr": 3,
+          "en": 3
+        }
+      }
+    },
+    "fr-FR": {
+      "previous": {
+        "count": 500,
+        "correct": 402,
+        "accuracy": 0.804,
+        "coverage": 0.994,
+        "predictions": {
+          "fr": 402,
+          "es": 46,
+          "und": 3,
+          "en": 49
+        }
+      },
+      "profile": {
+        "count": 500,
+        "correct": 471,
+        "accuracy": 0.942,
+        "coverage": 0.946,
+        "predictions": {
+          "fr": 471,
+          "und": 27,
+          "es": 2
+        }
+      }
+    },
+    "en-US": {
+      "previous": {
+        "count": 500,
+        "correct": 461,
+        "accuracy": 0.922,
+        "coverage": 0.982,
+        "predictions": {
+          "en": 461,
+          "und": 9,
+          "fr": 12,
+          "es": 18
+        }
+      },
+      "profile": {
+        "count": 500,
+        "correct": 461,
+        "accuracy": 0.922,
+        "coverage": 0.924,
+        "predictions": {
+          "en": 461,
+          "und": 38,
+          "fr": 1
+        }
+      }
+    }
+  },
+  "scope": "Latin-script language identification only. Training and testing use different official splits. Parallel utterances may share templates. Results do not measure project intent accuracy."
+}
